@@ -130,7 +130,7 @@ def main():
         
         with col1:
             st.subheader("Original Image")
-            st.image(image, caption="Uploaded Image", use_column_width=True)
+            st.image(image, caption="Uploaded Image", use_container_width=True)
         
         # Process the image
         with st.spinner("Detecting currency..."):
@@ -140,7 +140,7 @@ def main():
         
         with col2:
             st.subheader("Detection Results")
-            st.image(result_image, caption="Detected Currency", use_column_width=True)
+            st.image(result_image, caption="Detected Currency", use_container_width=True)
         
         # Display detection summary
         st.subheader("Detection Summary")
